@@ -1,0 +1,82 @@
+{
+  "cameras": [
+    {
+      "id": "cam_1781595138447_203",
+      "name": "Default Webcam",
+      "type": "usb",
+      "device_index": 0,
+      "ip": "",
+      "port": "",
+      "username": "",
+      "password": "",
+      "path": "",
+      "url": "",
+      "active": true
+    },
+    {
+      "id": "cam_1781595280932_813",
+      "name": "video",
+      "type": "file",
+      "device_index": 0,
+      "ip": "",
+      "port": "",
+      "username": "",
+      "password": "",
+      "path": "C:/Users/SCS/Videos/Wildlife.wmv",
+      "url": "",
+      "active": false
+    },
+    {
+      "id": "cam_1781675910475_936",
+      "name": "video2",
+      "type": "file",
+      "device_index": 0,
+      "ip": "",
+      "port": "",
+      "username": "",
+      "password": "",
+      "path": "E:/recording/2026-06-04 09-02-36.mp4",
+      "url": "",
+      "active": false
+    },
+    {
+      "id": "cam_1781758230939_635",
+      "name": "test demo",
+      "type": "file",
+      "device_index": 0,
+      "ip": "",
+      "port": "",
+      "username": "",
+      "password": "",
+      "path": "E:/testing video/test short video.mp4",
+      "url": "",
+      "active": false
+    },
+    {
+      "id": "cam_1782047992911_625",
+      "name": "short test",
+      "type": "file",
+      "device_index": 0,
+      "ip": "",
+      "port": "",
+      "username": "",
+      "password": "",
+      "path": "E:/testing video/test short video.mp4",
+      "url": "",
+      "active": false
+    },
+    {
+      "id": "cam_1784288412235_213",
+      "name": "north",
+      "type": "phone",
+      "device_index": 0,
+      "ip": "10.42.81.3",
+      "port": "4747",
+      "username": "",
+      "password": "zakria",
+      "path": "",
+      "url": "",
+      "active": false
+    }
+  ]
+}
